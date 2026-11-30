@@ -117,7 +117,7 @@ Cite: [APA](https://citation.doi.org/format?doi=10.7459/es/27.1.05&style=apa&lan
 - BenDavid-Hadar, I. (2024). Globalisation and education policy issues: The right to education. In *[Fourth International Handbook of Globalisation, Education and Policy Research](https://www.brownsbfs.co.uk/Product/Zajda-Joseph/Fourth-International-Handbook-of-Globalisation-Education-/9783031676666)* (pp. 373-389). Springer. <span class="tag">Book Chapter</span>
 > BenDavid-Hadar, I. (2024). Globalisation and education policy issues: The right to education. In J. Zajda (Ed.), *Fourth international handbook of globalisation, education and policy research* (pp. 373-389). Springer.
 
-- BenDavid-Hadar, I. (2016). [Education for all: The Israeli Ultra-Orthodox schools](https://doi.org/10.7459/ept/38.2.03). *Educational Practice & Theory, 38*(2), 23-39. <span class="tag">Journal Article</span>
+- BenDavid-Hadar, I. (2016). [Education for all: The Israeli Ultra-Orthodox schools](https://doi.org/10.7459/ept/38.2.03). *Educational Practice & Theory, 38*(2), 23-39. <span class="tag">Journal Article</span>[Author manuscript (PDF)](https://drive.google.com/file/d/1t7q4S7QRsiHuScMAVDiMnrAYi9k6KFNI/view)
 > BenDavid-Hadar, I. (2016). Education for all: The Israeli Ultra-Orthodox schools. *Educational Practice & Theory, 38*(2), 23-39. https://doi.org/10.7459/ept/38.2.03
 Cite: [APA](https://citation.doi.org/format?doi=10.7459/ept/38.2.03&style=apa&lang=en-US) &middot; [BibTeX](https://api.crossref.org/works/10.7459/ept/38.2.03/transform/application/x-bibtex) &middot; [Chicago](https://citation.doi.org/format?doi=10.7459/ept/38.2.03&style=chicago-author-date&lang=en-US)
 
