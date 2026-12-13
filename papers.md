@@ -148,7 +148,7 @@ Cite: [APA](https://citation.doi.org/format?doi=10.7459/es/26.3.07&style=apa&lan
 
 - Dadon-Golan, Z., & BenDavid-Hadar, I. (2025). [Problem-solving skills of Israeli higher education graduates in tech-rich environments: An analysis of PIAAC data](https://doi.org/10.1111/ejed.12921). *European Journal of Education, 60*(1), e12921. <span class="tag">Journal Article</span>
 
-> - Qadach, M., Da'as, R., & BenDavid-Hadar, I. (2026). [Linking professional development for teaching cross-curricular cognitive skills to teacher self-efficacy and professional satisfaction across four countries](https://doi.org/10.3390/educsci16111988). *Education Sciences, 16*(11), 1988. <span class="tag">Journal Article</span> &middot; [PDF](https://drive.google.com/file/d/1pAJRExxzoA55MzGcvufljeCHlOd61ZjH/vie
+- Qadach, M., Da'as, R., & BenDavid-Hadar, I. (2026). [Linking professional development for teaching cross-curricular cognitive skills to teacher self-efficacy and professional satisfaction across four countries](https://doi.org/10.3390/educsci16111988). *Education Sciences, 16*(11), 1988. <span class="tag">Journal Article</span> &middot; [PDF](https://drive.google.com/file/d/1pAJRExxzoA55MzGcvufljeCHlOd61ZjH/view)
 
 > - Dadon-Golan, Z., & BenDavid-Hadar, I. (2025). Problem-solving skills of Israeli higher education graduates in tech-rich environments: An analysis of PIAAC data. *European Journal of Education, 60*(1), Article e12921. https://doi.org/10.1111/ejed.12921
 Cite: [APA](https://citation.doi.org/format?doi=10.1111/ejed.12921&style=apa&lang=en-US) &middot; [BibTeX](https://api.crossref.org/works/10.1111/ejed.12921/transform/application/x-bibtex) &middot; [Chicago](https://citation.doi.org/format?doi=10.1111/ejed.12921&style=chicago-author-date&lang=en-US)
